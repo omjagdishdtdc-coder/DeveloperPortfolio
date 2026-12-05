@@ -1,0 +1,46 @@
+LINUX SYSTEM PROFILE
+====================
+
+1. Operating System
+Ubuntu 26.04.1 LTS
+Codename: Resolute Raccoon
+
+2. Kernel Information
+Linux DESKTOP-M6EL51V
+Kernel: 6.18.58.1-microsoft-standard-WSL2
+Architecture: x86_64
+
+3. Processor Information
+Processor: AMD Ryzen 7 7730U with Radeon Graphics
+CPU Cores: 8
+Threads: 16
+Virtualization: AMD-V
+Hypervisor: Microsoft
+
+4. Memory Information
+Total RAM available to Ubuntu: 7.5 GiB
+Used Memory: 580 MiB
+Free Memory: 6.3 GiB
+Available Memory: 6.9 GiB
+Swap: 2.0 GiB
+
+5. Disk Information
+Ubuntu Filesystem: 1007 GB
+Used: 1.9 GB
+Available: 954 GB
+
+Windows C Drive: 276 GB
+Available: 185 GB
+
+Windows D Drive: 201 GB
+Available: 200 GB
+
+6. User Information
+Hostname: DESKTOP-M6EL51V
+Username: om_jagdish_behera
+
+7. Working Directory
+/mnt/c/Users/OM JAGDISH BEHERA/cse103_lab/LAB3/my_first_repo/DeveloperPortfolio/Linux
+
+8. Environment
+Ubuntu running on Windows Subsystem for Linux (WSL2).
