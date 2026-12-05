@@ -27,3 +27,8 @@ This repository showcases my learning and practical work throughout the semester
 ## Learning Goals
 To develop practical skills in programming, Linux, automation, and cybersecurity.
 
+
+## Professional Profiles
+
+- **GitHub:** https://github.com/omjagdishdtdc-coder
+- **LinkedIn:** https://www.linkedin.com/in/om-jagdish-behera-12b279431
