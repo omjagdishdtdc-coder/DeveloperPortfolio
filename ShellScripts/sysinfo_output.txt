@@ -1,0 +1,22 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Om Jagdish Behera
+Roll Number: 2601410009
+Date: Sat Dec  5 15:56:37 UTC 2026
+
+----- CPU INFORMATION -----
+CPU Model: AMD Ryzen 7 7730U with Radeon Graphics
+CPU Cores: 8
+
+----- MEMORY INFORMATION -----
+Total Memory: 7.5Gi
+Used Memory: 600Mi
+
+----- TOP 3 PROCESSES BY CPU USAGE -----
+    PID COMMAND         %CPU
+  12848 wsl-pro-service  0.0
+      1 systemd          0.0
+   9544 systemd-udevd    0.0
+
+Report generated successfully.
